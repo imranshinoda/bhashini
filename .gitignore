@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Maven
 target/
 !.mvn/wrapper/maven-wrapper.jar
@@ -35,3 +36,22 @@ application-local.yml
 
 # Log directories
 src/main/resources/logs/
+=======
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# https://maven.apache.org/tools/wrapper/#Usage_with_or_without_Binary_JAR
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse m2e generated files
+# Eclipse Core
+.project
+# JDT-specific (Eclipse Java Development Tools)
+.classpath
+>>>>>>> b843e05ddea92a92c9e1a8317dba0fd3b4e02704
