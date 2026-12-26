@@ -1,0 +1,9 @@
+{
+  "PIPELINE_URL": "https://meity-auth.ulcacontrib.org/ulca/apis/v0/model/getModelsPipeline",
+  "LINE_SEPARATOR": " ^@$%^ ",
+  "PIPELINE_IDS": [
+    "660f813c0413087224435d2c",
+    "661f766432e53d4133f65399",
+	"64392f96daac500b55c543cd"
+  ]
+}
